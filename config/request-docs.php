@@ -4,7 +4,7 @@ return [
     // changes doc title
     'title' => 'LRD - Laravel Request Docs',
     'enabled' => true,
-    // change it to true will make lrd to throw exception if rules in request class need to be changed
+    // changing it to true will make lrd throw an exception if rules in request class need to be changed
     // keep it false
     'debug' => false,
 
@@ -17,7 +17,7 @@ return [
         // \Rakutentech\LaravelRequestDocs\NotFoundWhenProduction::class,
     ],
 
-    //Use only routes where ->uri start with next string Using Str::startWith( . e.g. - /api/mobile
+    //Use only routes where ->uri starts with next string Using Str::startsWith( . e.g. - /api/mobile
     'only_route_uri_start_with' => '',
 
     'hide_matching' => [
@@ -36,7 +36,7 @@ return [
     'hide_models_data' => false,
 
     // https://github.com/rakutentech/laravel-request-docs/pull/92
-    // When rules are put in other method than rules()
+    // When rules are put in a method other than rules()
     'rules_methods' => [
         'rules'
     ],
@@ -51,7 +51,7 @@ return [
         'Accept' => 'application/json',
     ],
 
-    // By default, LRD group your routes by the first /path.
+    // By default, LRD groups your routes by the first /path.
     // This is a set of regex to group your routes by prefix.
     'group_by' => [
         'uri_patterns' => [

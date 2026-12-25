@@ -44,7 +44,7 @@ class LaravelRequestDocsServiceProvider extends PackageServiceProvider
             ->name('request-docs.index')
             ->middleware(config('request-docs.middlewares'));
 
-        // Following url for api and assets, donot change to config one.
+        // Following url for api and assets, do not change to config one.
         Route::get("request-docs/api", [LaravelRequestDocsController::class, 'api'])
             ->name('request-docs.api')
             ->middleware(config('request-docs.middlewares'));
